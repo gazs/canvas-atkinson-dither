@@ -12,7 +12,7 @@ This code uses [Drag and Drop events][5], [WebWorkers][3] and the [FileReader][4
 
 (Oh, and of course, CoffeeScript, to compile the files into JS)
 
-[1]:https://www.tinrocket.com/content/hyperdither/
+[1]:https://www.tinrocket.com/apps/hyperdither/
 [2]:https://web.archive.org/web/20200111194326/verlagmartinkoch.at/software/dither/index.html
 [3]:https://developer.mozilla.org/en-US/docs/Web/API/Web_Workers_API/Using_web_workers
 [4]:https://developer.mozilla.org/en/DOM/FileReader
